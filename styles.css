@@ -2468,3 +2468,33 @@ a.onramp-item:hover h4{
 .deco__cs-grenade-flou{top:840px;right:-40px;width:clamp(150px,10vw,190px);opacity:.28;--rot:-14deg;filter:blur(4px) drop-shadow(0 14px 20px rgba(0,0,0,.4));height:auto;}
 .deco__cs-points-1{top:330px;left:max(16px,calc(50% - 790px));width:44px;opacity:.3;--rot:0deg;filter:none;height:auto;}
 .deco__cs-points-2{top:300px;right:max(16px,calc(50% - 780px));width:44px;opacity:.3;--rot:0deg;filter:none;height:auto;}
+
+/* ===== Objets du fond — version mobile et tablette (fixes, seulement en haut de page) ===== */
+/* Accueil (≤ 860 px) : pièce, jeton noir et petite pièce floue autour du titre */
+@media (max-width:860px){
+  .deco{display:block;height:420px}
+  .deco__item{display:none;--dx:0px!important;--dy:0px!important}
+  .deco__coin-star-1,.deco__chip-black-1,.deco__coin-crown{display:block}
+  .deco__coin-star-1{top:176px;left:-10px;right:auto;width:70px;opacity:.9}
+  .deco__chip-black-1{top:170px;right:-12px;left:auto;width:72px;opacity:.85}
+  .deco__coin-crown{top:118px;left:auto;right:30%;width:30px;opacity:.45}
+}
+/* Tablettes (601–860 px) : un peu plus d'espace au-dessus du titre de l'accueil */
+@media (min-width:601px) and (max-width:860px){
+  .hero{padding-top:128px}
+  .deco__coin-star-1{top:134px}
+  .deco__chip-black-1{top:128px}
+  .deco__coin-crown{top:96px}
+}
+/* Page CS2 (≤ 1100 px) : pièce, C4, petite pièce floue et points au-dessus de l'intro */
+@media (max-width:1100px){
+  .deco--cs2{display:block;height:420px}
+  .deco--cs2 .deco__item{display:none;--dx:0px!important;--dy:0px!important}
+  .deco--cs2 .deco__cs-piece,.deco--cs2 .deco__cs-c4,.deco--cs2 .deco__cs-piece-petite,.deco--cs2 .deco__cs-points-1,.deco--cs2 .deco__cs-points-2{display:block}
+  .cs2-intro-text{padding-top:104px!important}
+  .deco--cs2 .deco__cs-piece{top:96px;left:-8px;right:auto;width:62px;opacity:.9}
+  .deco--cs2 .deco__cs-c4{top:90px;right:-4px;left:auto;width:58px;opacity:.9}
+  .deco--cs2 .deco__cs-piece-petite{top:128px;right:34%;left:auto;width:28px;opacity:.45}
+  .deco--cs2 .deco__cs-points-1{top:140px;left:30%;right:auto;width:22px;opacity:.25}
+  .deco--cs2 .deco__cs-points-2{top:150px;right:16%;left:auto;width:22px;opacity:.25}
+}

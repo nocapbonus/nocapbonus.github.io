@@ -29,9 +29,9 @@
 
 :root{
   color-scheme:dark;
-  --bg:#0a1222;
-  --bg-panel:#101c30;
-  --line:#1e3350;
+  --bg:#07090e;
+  --bg-panel:#10151e;
+  --line:#222a36;
   --green:#4ade80;
   --green-hover:#5eeb95;
   --green-deep:#1f7a4d;
@@ -109,6 +109,37 @@ body{
   color:var(--text);
   font-family:var(--font-sans);
   line-height:1.6;
+}
+
+/* z-index:-1 : le fond passe derrière tout le contenu sans rien modifier d'autre */
+.site-bg{
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+}
+
+/* Lumière douce qui tombe du haut, légèrement décalée selon la souris */
+.site-bg__top{
+  position:absolute;
+  inset:0;
+  background:radial-gradient(ellipse 42% 55% at calc(50% + var(--bg-px, 0px)) 0%,
+    rgba(210,255,228,.16), rgba(34,197,94,.06) 45%, transparent 80%);
+}
+
+/* Halo vert qui suit la souris */
+.site-bg__halo{
+  position:absolute;
+  inset:0;
+  background:radial-gradient(600px circle at var(--bg-x, 50vw) var(--bg-y, -400px),
+    rgba(74,222,128,.11), rgba(34,197,94,.04) 40%, transparent 65%);
+}
+
+/* Grain très fin (texture premium) */
+.site-bg__grain{
+  position:absolute;
+  inset:0;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 a{
@@ -1033,7 +1064,9 @@ footer a.help{
 }
 
 .card{
-  background:var(--bg-panel);
+  background:rgba(12,16,24,.86);
+  -webkit-backdrop-filter:blur(6px);
+  backdrop-filter:blur(6px);
   border:1px solid var(--line);
   border-radius:14px;
   overflow:hidden;
@@ -1042,6 +1075,25 @@ footer a.help{
   align-items:center;
   position:relative;
   transition:border-color 200ms ease, box-shadow 200ms ease;
+}
+
+/* ::after par-dessus la carte (ne pas toucher au positionnement des enfants, ex. .rank) */
+.card::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  pointer-events:none;
+  opacity:0;
+  transition:opacity .3s ease;
+  background:radial-gradient(380px circle at var(--cx, 50%) var(--cy, 50%),
+    rgba(255,255,255,.06), transparent 60%);
+}
+
+@media (hover:hover){
+  .card:hover::after{
+    opacity:1;
+  }
 }
 
 .card.card-hidden,

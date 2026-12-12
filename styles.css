@@ -2460,7 +2460,7 @@ a.onramp-item:hover h4{
 /* Sur la page CS2, le contenu est plus large : objets masqués sous 1100 px */
 @media (max-width:1100px){.deco--cs2{display:none}}
 .deco__cs-piece{top:150px;left:max(16px,calc(50% - 730px));width:clamp(115px,7.6vw,148px);opacity:.92;--rot:-10deg;height:auto;}
-.deco__cs-grenade{top:100px;right:max(16px,calc(50% - 690px));width:clamp(100px,6.6vw,128px);opacity:.92;--rot:8deg;height:auto;}
+.deco__cs-c4{top:95px;right:max(16px,calc(50% - 700px));width:clamp(110px,7.2vw,138px);opacity:.95;--rot:0deg;height:auto;}
 .deco__cs-piece-petite{top:290px;right:max(16px,calc(50% - 545px));width:clamp(50px,3.4vw,66px);opacity:.5;--rot:18deg;filter:blur(2px) drop-shadow(0 6px 10px rgba(0,0,0,.35));height:auto;}
 .deco__cs-caisse{top:515px;left:max(16px,calc(50% - 745px));width:clamp(150px,9.6vw,185px);opacity:.92;--rot:-4deg;height:auto;}
 .deco__cs-balles{top:500px;right:max(16px,calc(50% - 725px));width:clamp(115px,7.2vw,138px);opacity:.92;--rot:34deg;height:auto;}

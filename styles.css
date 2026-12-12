@@ -1197,25 +1197,6 @@ footer a.help{
   transition:border-color 200ms ease, box-shadow 200ms ease;
 }
 
-/* ::after par-dessus la carte (ne pas toucher au positionnement des enfants, ex. .rank) */
-.card::after{
-  content:"";
-  position:absolute;
-  inset:0;
-  border-radius:inherit;
-  pointer-events:none;
-  opacity:0;
-  transition:opacity .3s ease;
-  background:radial-gradient(380px circle at var(--cx, 50%) var(--cy, 50%),
-    rgba(255,255,255,.06), transparent 60%);
-}
-
-@media (hover:hover){
-  .card:hover::after{
-    opacity:1;
-  }
-}
-
 .card.card-hidden,
 .card.lang-hidden{
   display:none;

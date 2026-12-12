@@ -22,11 +22,4 @@
     tx = e.clientX / innerWidth * 2 - 1; ty = e.clientY / innerHeight * 2 - 1; start();
   }, { passive: true });
   document.addEventListener('pointerleave', function () { tx = 0; ty = 0; start(); });
-  document.querySelectorAll('.card').forEach(function (card) {
-    card.addEventListener('pointermove', function (e) {
-      var r = card.getBoundingClientRect();
-      card.style.setProperty('--cx', (e.clientX - r.left) + 'px');
-      card.style.setProperty('--cy', (e.clientY - r.top) + 'px');
-    }, { passive: true });
-  });
 })();

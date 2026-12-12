@@ -2475,8 +2475,8 @@ a.onramp-item:hover h4{
   .deco{display:block;height:420px}
   .deco__item{display:none;--dx:0px!important;--dy:0px!important}
   .deco__coin-star-1,.deco__chip-black-1,.deco__coin-crown{display:block}
-  .deco__coin-star-1{top:176px;left:-10px;right:auto;width:70px;opacity:.9}
-  .deco__chip-black-1{top:170px;right:-12px;left:auto;width:72px;opacity:.85}
+  .deco__coin-star-1{top:176px;left:12px;right:auto;width:66px;opacity:.9}
+  .deco__chip-black-1{top:170px;right:12px;left:auto;width:68px;opacity:.85}
   .deco__coin-crown{top:118px;left:auto;right:30%;width:30px;opacity:.45}
 }
 /* Tablettes (601–860 px) : un peu plus d'espace au-dessus du titre de l'accueil */
@@ -2492,8 +2492,8 @@ a.onramp-item:hover h4{
   .deco--cs2 .deco__item{display:none;--dx:0px!important;--dy:0px!important}
   .deco--cs2 .deco__cs-piece,.deco--cs2 .deco__cs-c4,.deco--cs2 .deco__cs-piece-petite,.deco--cs2 .deco__cs-points-1,.deco--cs2 .deco__cs-points-2{display:block}
   .cs2-intro-text{padding-top:104px!important}
-  .deco--cs2 .deco__cs-piece{top:96px;left:-8px;right:auto;width:62px;opacity:.9}
-  .deco--cs2 .deco__cs-c4{top:90px;right:-4px;left:auto;width:58px;opacity:.9}
+  .deco--cs2 .deco__cs-piece{top:96px;left:12px;right:auto;width:60px;opacity:.9}
+  .deco--cs2 .deco__cs-c4{top:90px;right:12px;left:auto;width:56px;opacity:.9}
   .deco--cs2 .deco__cs-piece-petite{top:128px;right:34%;left:auto;width:28px;opacity:.45}
   .deco--cs2 .deco__cs-points-1{top:140px;left:30%;right:auto;width:22px;opacity:.25}
   .deco--cs2 .deco__cs-points-2{top:150px;right:16%;left:auto;width:22px;opacity:.25}

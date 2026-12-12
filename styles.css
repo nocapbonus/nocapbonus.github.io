@@ -1032,6 +1032,126 @@ footer a.help{
   text-align:center;
 }
 
+.deco{
+  position:absolute;
+  top:0;
+  left:0;
+  right:0;
+  height:1150px;
+  z-index:-1;
+  pointer-events:none;
+  overflow:hidden;
+}
+
+.deco__item{
+  position:absolute;
+  transform:translate3d(var(--dx,0),var(--dy,0),0) rotate(var(--rot,0deg));
+  will-change:transform;
+  filter:drop-shadow(0 10px 18px rgba(0,0,0,.45));
+}
+
+/* à gauche du titre */
+.deco__coin-star-1{
+  top:170px;
+  left:max(16px,calc(50% - 630px));
+  width:clamp(115px,7.6vw,148px);
+  height:auto;
+  opacity:.85;
+  --rot:-10deg;
+}
+
+/* à droite du titre */
+.deco__chip-black-1{
+  top:118px;
+  right:max(16px,calc(50% - 650px));
+  width:clamp(115px,7.6vw,148px);
+  height:auto;
+  opacity:.8;
+  --rot:8deg;
+}
+
+/* petite pièce floue, en haut entre le titre et le jeton noir */
+.deco__coin-crown{
+  top:110px;
+  right:max(16px,calc(50% - 380px));
+  width:clamp(52px,3.6vw,70px);
+  height:auto;
+  opacity:.5;
+  --rot:16deg;
+  filter:blur(2px) drop-shadow(0 6px 10px rgba(0,0,0,.35));
+}
+
+/* jeton noir flou-léger, à gauche du titre "Top 3" */
+.deco__chip-black-2{
+  top:405px;
+  left:max(16px,calc(50% - 560px));
+  width:clamp(92px,6.2vw,120px);
+  height:auto;
+  opacity:.55;
+  --rot:-8deg;
+  filter:blur(1.2px) drop-shadow(0 6px 10px rgba(0,0,0,.35));
+}
+
+/* dé, à droite du titre "Top 3" */
+.deco__dice{
+  top:380px;
+  right:max(16px,calc(50% - 600px));
+  width:clamp(90px,6vw,116px);
+  height:auto;
+  opacity:.85;
+  --rot:-6deg;
+}
+
+/* gros objet flou qui dépasse du bord gauche, au niveau des cartes */
+.deco__chip-green{
+  top:800px;
+  left:-60px;
+  width:clamp(195px,12.5vw,240px);
+  height:auto;
+  opacity:.3;
+  --rot:14deg;
+  filter:blur(5px) drop-shadow(0 14px 20px rgba(0,0,0,.4));
+}
+
+/* gros objet flou qui dépasse du bord droit, au niveau des cartes */
+.deco__coin-star-2{
+  top:870px;
+  right:-50px;
+  width:clamp(155px,10.5vw,200px);
+  height:auto;
+  opacity:.28;
+  --rot:-18deg;
+  filter:blur(4px) drop-shadow(0 14px 20px rgba(0,0,0,.4));
+}
+
+/* accent points, à gauche au niveau du titre "Top 3" */
+.deco__points-1{
+  top:430px;
+  left:max(16px,calc(50% - 700px));
+  width:44px;
+  height:auto;
+  opacity:.3;
+  --rot:0deg;
+  filter:none;
+}
+
+/* accent points, à droite au-dessus du titre "Top 3" */
+.deco__points-2{
+  top:340px;
+  right:max(16px,calc(50% - 700px));
+  width:44px;
+  height:auto;
+  opacity:.3;
+  --rot:0deg;
+  filter:none;
+}
+
+@media (max-width:860px){
+  .deco{
+    display:none;
+  }
+}
+
 .hero h1{
   font-family:var(--font-heading);
   font-size:clamp(24px,4vw,38px);

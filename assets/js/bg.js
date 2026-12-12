@@ -2,27 +2,26 @@
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var touch = window.matchMedia('(hover: none)').matches;
   if (reduce || touch) return;
-
   var root = document.documentElement;
-  var tx = innerWidth / 2, ty = -400, x = tx, y = ty, px = 0, ptx = 0, running = false;
-
+  var items = [].slice.call(document.querySelectorAll('.deco__item')).map(function (el) {
+    return { el: el, d: parseFloat(el.dataset.depth) || 0.5 };
+  });
+  var tx = 0, ty = 0, x = 0, y = 0, px = 0, running = false;
   function tick() {
-    x += (tx - x) * 0.12; y += (ty - y) * 0.12; px += (ptx - px) * 0.05;
-    root.style.setProperty('--bg-x', x.toFixed(1) + 'px');
-    root.style.setProperty('--bg-y', y.toFixed(1) + 'px');
-    root.style.setProperty('--bg-px', px.toFixed(1) + 'px');
-    if (Math.abs(tx - x) + Math.abs(ty - y) + Math.abs(ptx - px) > 0.5) {
-      requestAnimationFrame(tick);
-    } else { running = false; }
+    x += (tx - x) * 0.07; y += (ty - y) * 0.07;
+    for (var i = 0; i < items.length; i++) {
+      var it = items[i];
+      it.el.style.setProperty('--dx', (-x * it.d * 46).toFixed(1) + 'px');
+      it.el.style.setProperty('--dy', (-y * it.d * 32).toFixed(1) + 'px');
+    }
+    root.style.setProperty('--bg-px', (x * 40).toFixed(1) + 'px');
+    if (Math.abs(tx - x) + Math.abs(ty - y) > 0.002) requestAnimationFrame(tick); else running = false;
   }
   function start() { if (!running) { running = true; requestAnimationFrame(tick); } }
-
   addEventListener('pointermove', function (e) {
-    tx = e.clientX; ty = e.clientY; ptx = (e.clientX / innerWidth - 0.5) * 80; start();
+    tx = e.clientX / innerWidth * 2 - 1; ty = e.clientY / innerHeight * 2 - 1; start();
   }, { passive: true });
-  document.addEventListener('pointerleave', function () { ty = -400; start(); });
-
-  // Reflet sur les cartes
+  document.addEventListener('pointerleave', function () { tx = 0; ty = 0; start(); });
   document.querySelectorAll('.card').forEach(function (card) {
     card.addEventListener('pointermove', function (e) {
       var r = card.getBoundingClientRect();

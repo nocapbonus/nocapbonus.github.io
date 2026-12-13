@@ -2681,3 +2681,6 @@ html[lang="pl"] .filter-bar::before{content:"Filtruj"}
 
 /* Correctif : fond des cartes + reflet */
 .filter-bar-outer{background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0) 60%),#0d1117;border:1px solid #2c3542;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 10px 30px -16px rgba(0,0,0,.8)}
+
+/* Perf : la lumière du haut bouge par transform (plus de recalcul de toute la page) */
+.site-bg__top{left:-60px;right:-60px;will-change:transform;background:radial-gradient(ellipse 42% 55% at 50% 0%,rgba(210,255,228,.16),rgba(34,197,94,.06) 45%,transparent 80%)}

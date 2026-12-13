@@ -2684,3 +2684,8 @@ html[lang="pl"] .filter-bar::before{content:"Filtruj"}
 
 /* Perf : la lumière du haut bouge par transform (plus de recalcul de toute la page) */
 .site-bg__top{left:-60px;right:-60px;will-change:transform;background:radial-gradient(ellipse 42% 55% at 50% 0%,rgba(210,255,228,.16),rgba(34,197,94,.06) 45%,transparent 80%)}
+
+/* Accessibilité : contrastes, liens et titres du pied de page */
+.top3-cond dt{color:#808a99}
+footer a.help,a[href*="begambleaware"],a[href*="jeuxresponsables"]{text-decoration:underline;text-underline-offset:2px}
+.footer-col h2{font-family:var(--font-heading);font-weight:700;font-size:var(--fs-base);margin:0 0 14px;color:var(--text)}

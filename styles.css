@@ -2591,3 +2591,6 @@ a.onramp-item:hover h4{
 /* Plus de vert sur Wager « Aucun » ni sur le badge Wager free */
 .card-top3 .top3-cond div:first-child dd{color:#e6e9ef}
 .card-top3 .info .badge.badge-ok{color:#c5ccd6;border-color:#2a313c}
+
+/* Cartes nouveau format : bloc phrase + conditions rapproché du nom */
+@media (min-width:1101px){.card-top3{grid-template-columns:220px 290px minmax(0,1fr) 190px}.card-top3 .info{padding-right:0}.card-top3 .top3-details{padding-left:0}}

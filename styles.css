@@ -2594,3 +2594,37 @@ a.onramp-item:hover h4{
 
 /* Cartes nouveau format : bloc phrase + conditions rapproché du nom */
 @media (min-width:1101px){.card-top3{grid-template-columns:220px 290px minmax(0,1fr) 190px}.card-top3 .info{padding-right:0}.card-top3 .top3-details{padding-left:0}}
+
+/* Fiches « Voir les détails » en sombre */
+.modal-overlay{background:rgba(3,5,8,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.modal-card{background:#0d1117;color:#e6e9ef;border:1px solid #222a36;max-width:980px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.modal-left{background:#10151e;border-right:1px solid #1c232e}
+.modal-close{color:#8a94a3;transition:color .15s}
+.modal-close:hover{color:#fff}
+.modal-logo{box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+.modal-name{color:#f5f7fa}
+.modal-desc{color:#aab3bf}
+.modal-desc b{color:#f5f7fa;font-weight:600}
+.modal-highlight{background:rgba(74,222,128,.06);border:1px solid rgba(74,222,128,.22);color:#d9f7e4;font-weight:500}
+.modal-highlight::before{color:#4ade80}
+.modal-wager-note{color:#8a94a3}
+.modal-license{color:#6c7584;border-top:1px solid #1c232e}
+.modal-right h3{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#6c7584;margin:4px 0 18px}
+.modal-info-list{gap:0}
+.modal-info-list li{border-bottom:1px solid #1a212b;padding:13px 0}
+.modal-info-list li:first-child{border-top:1px solid #1a212b}
+.modal-info-list li span:first-child{font-weight:500;color:#8a94a3}
+.modal-info-list li span:last-child{color:#f5f7fa;font-weight:600}
+.modal-highlight li::marker{color:#4ade80}
+@media (max-width:620px){.modal-left{border-right:0;border-bottom:1px solid #1c232e}}
+/* Teinte graphite (gris neutre) */
+.modal-overlay{background:rgba(3,5,8,.62)}
+.modal-card{background:#131416;border-color:#2a2c30}
+.modal-left{background:#18191c;border-right-color:#26282c}
+.modal-desc{color:#b8bcc2}
+.modal-wager-note{color:#959aa1}
+.modal-license{color:#7d8188;border-top-color:#26282c}
+.modal-right h3{color:#7d8188}
+.modal-info-list li,.modal-info-list li:first-child{border-color:#222428}
+.modal-info-list li span:first-child{color:#9a9fa6}
+.modal-logo{box-shadow:0 0 0 1px rgba(255,255,255,.1)}

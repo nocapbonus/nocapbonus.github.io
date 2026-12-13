@@ -30,7 +30,6 @@
   .card .art{align-self:stretch;height:auto;min-height:150px;overflow:hidden;}
   .card .art > img, .card .art > video{position:absolute;inset:0;}
   .card-top3 .art{min-height:159px;}
-  .card-top3 .info{align-self:start;}
   @media (max-width:720px){ .card .art{height:110px;min-height:0;} }
   /* couronne du H2 "Top 3", posée en CSS sur le "o" plutôt que dans le texte lu par Google */
   .crown-t::after{
@@ -361,11 +360,19 @@
       <div class="rank">1</div>
       <div class="art"><img src="assets/img/stake.gif" width="336" height="280" alt="Stake Casino" fetchpriority="high" style="width:100%;height:100%;object-fit:cover;"></div>
       <div class="info">
-        <span class="badge">🌍 VPN</span>
-        <span class="badge badge-red"><span style="color:#f7931a;">₿</span> Crypto</span>
-        <span class="badge badge-green">💳 CB</span>
+        <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s7.5-3.6 7.5-9.5V5.6L12 3 4.5 5.6V12c0 5.9 7.5 9.5 7.5 9.5z"/></svg>VPN</span>
+        <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true" class="ic-btc"><path d="M9 6.5h5a2.6 2.6 0 0 1 0 5.2H9zm0 5.2h6a2.7 2.7 0 0 1 0 5.4H9zM9 5v13.6M11 4.5V3M11 20.5V19M13.5 4.5V3M13.5 20.5V19"/></svg>Crypto</span>
+        <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19M6.5 14.5h3"/></svg>CB</span>
         <div class="bonus-line">Stake</div>
-        <div class="sub">L'un des casinos crypto qui récompensent le plus leurs joueurs, avec un programme VIP de référence.</div>
+        <div class="top3-offer"><span class="top3-label">Offre</span><strong>Programme VIP</strong><span>Cashback &amp; paliers VIP</span></div>
+      </div>
+      <div class="top3-details">
+        <div class="sub">L'un des casinos crypto qui récompensent le plus leurs joueurs réguliers.</div>
+        <dl class="top3-cond">
+          <div><dt>Wager</dt><dd class="ok">Aucun</dd></div>
+          <div><dt>Dépôt min.</dt><dd>Aucun</dd></div>
+          <div><dt>Avantage</dt><dd class="ok">Récompenses VIP</dd></div>
+        </dl>
       </div>
       <div class="cta-col">
         <a class="btn" href="https://stake.bet/?c=nocapbonus" target="_blank" rel="sponsored nofollow noopener" data-aff="stake" data-aff-pos="1" data-aff-place="card">Activer l'offre</a>
@@ -377,11 +384,19 @@
       <div class="rank">2</div>
       <div class="art"><img src="assets/img/onlywin-carte.jpg" width="1096" height="768" alt="OnlyWin" style="width:100%;height:100%;object-fit:cover;"></div>
       <div class="info">
-        <span class="badge badge-red"><span style="color:#f7931a;">₿</span> Crypto</span>
-        <span class="badge badge-green">💳 CB</span>
-        <span class="badge badge-blue">🎯 Wager</span>
+        <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true" class="ic-btc"><path d="M9 6.5h5a2.6 2.6 0 0 1 0 5.2H9zm0 5.2h6a2.7 2.7 0 0 1 0 5.4H9zM9 5v13.6M11 4.5V3M11 20.5V19M13.5 4.5V3M13.5 20.5V19"/></svg>Crypto</span>
+        <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19M6.5 14.5h3"/></svg>CB</span>
+        <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1.4" class="ic-fill"/></svg>Wager</span>
         <div class="bonus-line">OnlyWin</div>
-        <div class="sub">Jusqu'à 3 000 € + 500 tours gratuits sur tes 4 premiers dépôts, et jusqu'à 15 % de cashback chaque semaine.</div>
+        <div class="top3-offer"><span class="top3-label">Bonus de bienvenue</span><strong>3 000 €</strong><span>+ 500 free spins</span></div>
+      </div>
+      <div class="top3-details">
+        <div class="sub">Sur tes 4 premiers dépôts, avec jusqu'à 15 % de cashback chaque semaine.</div>
+        <dl class="top3-cond">
+          <div><dt>Wager</dt><dd>x45</dd></div>
+          <div><dt>Dépôt min.</dt><dd>30 €</dd></div>
+          <div><dt>Avantage</dt><dd class="ok">Bonus hebdomadaire</dd></div>
+        </dl>
       </div>
       <div class="cta-col">
         <a class="btn" href="https://media.vegaslegends.com/visit/?bta=37446&brand=onlywin" target="_blank" rel="sponsored nofollow noopener" data-aff="onlywin" data-aff-pos="2" data-aff-place="card">Activer l'offre</a>
@@ -393,11 +408,19 @@
       <div class="rank">3</div>
       <div class="art"><img src="assets/img/simsinos.webp" width="880" height="730" alt="Simsinos Casino" style="width:100%;height:100%;object-fit:cover;"></div>
       <div class="info">
-        <span class="badge badge-red"><span style="color:#f7931a;">₿</span> Crypto</span>
-        <span class="badge badge-green">💳 CB</span>
-        <span class="badge">🔓 Wager free</span>
+        <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true" class="ic-btc"><path d="M9 6.5h5a2.6 2.6 0 0 1 0 5.2H9zm0 5.2h6a2.7 2.7 0 0 1 0 5.4H9zM9 5v13.6M11 4.5V3M11 20.5V19M13.5 4.5V3M13.5 20.5V19"/></svg>Crypto</span>
+        <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19M6.5 14.5h3"/></svg>CB</span>
+        <span class="badge badge-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5"/><path d="M8 10.5V7.3a4 4 0 0 1 7.6-1.8"/><path d="M12 14.5v2.5"/></svg>Wager free</span>
         <div class="bonus-line">Simsinos</div>
-        <div class="sub">Un pack de bienvenue jusqu'à 500€ + 250 free spins, le tout sans wager.</div>
+        <div class="top3-offer"><span class="top3-label">Bonus de bienvenue</span><strong>500 €</strong><span>+ 250 free spins</span></div>
+      </div>
+      <div class="top3-details">
+        <div class="sub">Pack sans condition de mise : les gains sont directement retirables.</div>
+        <dl class="top3-cond">
+          <div><dt>Wager</dt><dd class="ok">Aucun</dd></div>
+          <div><dt>Dépôt min.</dt><dd>20 €</dd></div>
+          <div><dt>Avantage</dt><dd class="ok">Wager free</dd></div>
+        </dl>
       </div>
       <div class="cta-col">
         <a class="btn" href="https://record.simsinopartners.com/_0hqGoR1dQmVZSuvhn4yj1mNd7ZgqdRLk/1/" target="_blank" rel="sponsored nofollow noopener" data-aff="simsinos" data-aff-pos="3" data-aff-place="card">Activer l'offre</a>

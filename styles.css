@@ -2498,3 +2498,88 @@ a.onramp-item:hover h4{
   .deco--cs2 .deco__cs-points-1{top:140px;left:30%;right:auto;width:22px;opacity:.25}
   .deco--cs2 .deco__cs-points-2{top:150px;right:16%;left:auto;width:22px;opacity:.25}
 }
+
+/* ===== Nouveau format des cartes du Top 3 ===== */
+.card-top3{display:grid;grid-template-columns:240px minmax(0,1fr) minmax(0,1.25fr) 200px;align-items:stretch}
+.card-top3 .rank{display:none}
+.card-top3 .info{padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.card-top3 .bonus-line{font-size:22px;margin:8px 0 10px}
+.top3-offer{display:flex;flex-direction:column}
+.top3-label{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#7d8696;margin-bottom:4px}
+.top3-offer strong{font-family:Montserrat,sans-serif;font-weight:700;font-size:22px;line-height:1.1;color:#f5f7fa}
+.top3-offer span:last-child{font-size:13.5px;font-weight:600;color:#b9c1cd;margin-top:5px}
+.top3-details{padding:20px 24px 20px 0;display:flex;flex-direction:column;justify-content:center}
+.top3-details .sub{margin:0 0 12px;font-size:var(--fs-sm);color:var(--text-dim)}
+.top3-cond{margin:0;display:grid;grid-template-columns:80px 110px 1fr;border-top:1px solid rgba(255,255,255,.07)}
+.top3-cond div{padding:10px 0 0;white-space:nowrap}
+.top3-cond div+div{border-left:1px solid rgba(255,255,255,.07);padding-left:18px}
+.top3-cond dt{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#6c7584;margin-bottom:4px}
+.top3-cond dd{margin:0;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:#e6e9ef}
+.top3-cond dd.ok{color:#4ade80}
+.card-top3 .cta-col{padding:20px 24px;flex-direction:column;align-items:stretch;justify-content:center}
+.card-top3 .cta-col .btn{justify-content:center}
+@media (max-width:1100px){
+  .card-top3{grid-template-columns:200px minmax(0,1fr) 180px}
+  .top3-details{grid-column:2 / 4;padding:0 24px 20px 26px}
+}
+@media (max-width:720px){
+  .card-top3{grid-template-columns:1fr}
+  .top3-details{grid-column:auto;padding:0 20px 16px}
+  .card-top3 .info{padding:16px 20px 12px}
+  .card-top3 .cta-col{padding:0 20px 20px;flex-direction:row;align-items:stretch}
+  .top3-cond{grid-template-columns:auto auto 1fr}
+  .top3-cond div+div{padding-left:12px}
+}
+
+/* Correctif format Top 3 */
+.card-top3 .info{display:block;align-self:center;padding:22px 24px}
+.card-top3 .info .badge{display:inline-block;width:auto;margin:0 5px 8px 0}
+.card-top3 .bonus-line{font-size:22px;margin:4px 0 10px}
+.card-top3 .art{min-height:0;height:auto}
+.card-top3 .top3-details{align-self:center}
+.card-top3 .top3-details .sub{font-size:13.5px;line-height:1.55}
+.card-top3 .cta-col{flex-direction:column;align-items:stretch;gap:8px;align-self:center;padding:20px 24px}
+.card-top3 .cta-col .btn{width:100%;text-align:center}
+@media (max-width:720px){.card-top3 .art{height:150px}.card-top3 .cta-col{flex-direction:row}.card-top3 .cta-col .btn{flex:1}}
+
+/* Top 3 : cartes plus compactes et contour fin */
+.card-top3{border-width:1px!important;border-color:rgba(var(--card-color),.65)!important}
+@media (min-width:1101px){
+  .card-top3{grid-template-columns:220px minmax(0,.9fr) minmax(0,1.3fr) 190px}
+}
+@media (hover:hover){.card-top3:hover{border-color:rgba(var(--card-color),.95)!important;box-shadow:0 8px 28px -10px rgba(var(--card-color),.35)!important}}
+.card-top3 .info{padding:16px 22px}
+.card-top3 .info .badge{margin:0 5px 6px 0}
+.card-top3 .bonus-line{font-size:20px;margin:2px 0 6px}
+.top3-label{display:none}
+.top3-offer{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:0 8px}
+.top3-offer strong{font-size:18px}
+.top3-offer span:last-child{font-size:13px;margin-top:0}
+.card-top3 .top3-details{padding:16px 22px 16px 0}
+.card-top3 .top3-details .sub{font-size:13px;margin:0 0 10px}
+.top3-cond div{padding-top:8px}
+.card-top3 .cta-col{padding:16px 22px;gap:7px}
+.card-top3 .cta-col .btn{padding-top:10px;padding-bottom:10px}
+
+/* Top 3 : badges en haut, phrases plus à gauche, badges sobres */
+@media (min-width:1101px){.card-top3{grid-template-columns:220px 250px minmax(0,1fr) 190px}.card-top3 .top3-details{padding-left:4px}}
+@media (min-width:721px) and (max-width:1100px){.card-top3 .art{grid-column:1;grid-row:1/3}.card-top3 .info{grid-column:2;grid-row:1}.card-top3 .cta-col{grid-column:3;grid-row:1/3}.card-top3 .top3-details{grid-column:2;grid-row:2;padding:0 22px 16px}}
+.card-top3 .info{align-self:start;padding:16px 22px 14px}
+.card-top3 .info .badge{font-size:11px;color:#c5ccd6;border:1px solid #2a313c;background:#11151c;box-shadow:none;padding:3px 9px;border-radius:999px}
+.card-top3 .info .badge.badge-ok{color:#4ade80;border-color:rgba(74,222,128,.35)}
+
+/* Top 3 : icônes fines dans les badges */
+.card-top3 .info .badge{display:inline-flex;align-items:center;gap:5px}
+.card-top3 .info .badge svg{width:12px;height:12px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+.card-top3 .info .badge svg .ic-fill{fill:currentColor;stroke:none}
+.card-top3 .info .badge svg.ic-btc{stroke:#f7931a;opacity:1}
+@media (min-width:1101px){.card-top3{grid-template-columns:220px 290px minmax(0,1fr) 190px}}
+.card-top3 .info .badge{padding:3px 8px;margin:0 4px 6px 0;gap:4px}
+
+/* Top 3 : bloc conditions plus aéré */
+.card-top3 .top3-details .sub{font-size:13px;line-height:1.5;margin:0 0 14px;color:#9aa3b0}
+.card-top3 .top3-cond{border-top:0;display:flex;flex-wrap:wrap;gap:10px 34px}
+.card-top3 .top3-cond div,.card-top3 .top3-cond div+div{padding:0;border:0}
+.card-top3 .top3-cond dt{font-size:9.5px;letter-spacing:.12em;margin-bottom:5px}
+.card-top3 .top3-cond dd{font-family:inherit;font-size:14px;font-weight:600}
+@media (max-width:720px){.card-top3 .top3-details{padding:4px 22px 14px}.card-top3 .top3-cond{gap:10px 22px}}

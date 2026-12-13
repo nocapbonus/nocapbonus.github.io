@@ -2629,3 +2629,22 @@ a.onramp-item:hover h4{
 .modal-info-list li span:first-child{color:#a6aab0}
 .modal-highlight{background:rgba(74,222,128,.08);border-color:rgba(74,222,128,.28)}
 .modal-logo{box-shadow:0 0 0 1px rgba(255,255,255,.12)}
+
+/* Page CS2 : cartes au style des cartes casino */
+.cs2-board .cs2-card{border-width:1px!important;border-color:rgba(var(--card-color),.65)!important}
+@media (hover:hover){.cs2-board .cs2-card:hover{border-color:rgba(var(--card-color),.95)!important;box-shadow:0 8px 28px -10px rgba(var(--card-color),.35)!important}}
+.cs2-board .cs2-card .art{padding-top:0;height:auto;aspect-ratio:16/5}
+.cs2-board .cs2-card .info{padding:18px 22px 6px}
+.cs2-card .info .badge{display:inline-flex;align-items:center;gap:4px;font-size:11px;color:#c5ccd6;border:1px solid #2a313c;background:#11151c;box-shadow:none;padding:3px 8px;border-radius:999px;margin:0 4px 8px 0}
+.cs2-card .info .badge svg{width:12px;height:12px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+.cs2-board .cs2-card .bonus-line{font-size:20px;margin:2px 0 4px}
+.cs2-card .top3-offer{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:0 8px;margin-bottom:10px}
+.cs2-card .top3-offer strong{font-size:18px}
+.cs2-card .top3-offer span:last-child{font-size:13px;margin-top:0}
+.cs2-card .info .sub{font-size:13px;line-height:1.5;color:#9aa3b0;margin:0 0 14px}
+.cs2-card .top3-cond{border-top:0;display:flex;flex-wrap:wrap;gap:10px 30px;margin-bottom:6px}
+.cs2-card .top3-cond div,.cs2-card .top3-cond div+div{padding:0;border:0}
+.cs2-card .top3-cond dt{font-size:9.5px;letter-spacing:.12em;margin-bottom:5px}
+.cs2-card .top3-cond dd{font-family:inherit;font-size:14px;font-weight:600}
+.cs2-board .cs2-card .cta-col{padding:12px 22px 22px}
+.cs2-board .cs2-card .copy-code-hint{margin-top:-8px}

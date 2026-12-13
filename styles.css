@@ -2583,3 +2583,11 @@ a.onramp-item:hover h4{
 .card-top3 .top3-cond dt{font-size:9.5px;letter-spacing:.12em;margin-bottom:5px}
 .card-top3 .top3-cond dd{font-family:inherit;font-size:14px;font-weight:600}
 @media (max-width:720px){.card-top3 .top3-details{padding:4px 22px 14px}.card-top3 .top3-cond{gap:10px 22px}}
+
+/* Cartes liste au format Top 3 : la colonne du nom s'élargit pour 4 badges */
+@media (min-width:1101px){.card-top3{grid-template-columns:220px 310px minmax(0,1fr) 190px}}
+.card-top3 .info .badge{padding:3px 7px;margin-right:3px}
+
+/* Plus de vert sur Wager « Aucun » ni sur le badge Wager free */
+.card-top3 .top3-cond div:first-child dd{color:#e6e9ef}
+.card-top3 .info .badge.badge-ok{color:#c5ccd6;border-color:#2a313c}
